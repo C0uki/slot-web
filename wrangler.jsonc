@@ -1,0 +1,6 @@
+{
+  "name": "slot-web",
+  "compatibility_date": "2026-12-03",
+  "assets": { "directory": "./dist" },
+  "routes": [{ "pattern": "slot-web.c0uki.com", "custom_domain": true }]
+}
